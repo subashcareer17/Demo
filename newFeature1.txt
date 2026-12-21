@@ -1,3 +1,7 @@
 Hello this is subash , I am practicing git hub now .
 i am a test engineer for more than 7 years.
 I know automation testing , i have expertice in developing automation frame works 
+I know Python and java programming language 
+Web automation using selenium 
+API testing using post man 
+
